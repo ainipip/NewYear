@@ -13,9 +13,18 @@ const NO_NAME = "to you";            // shown when the link has no name from the
 // ====================================
 
 const params = new URLSearchParams(location.search);
-const asked = Array.from((params.get("name") || params.get("to") || "").replace(/\s+/g, " ").trim()).slice(0, 40).join("");
-const preset = Object.hasOwn(FAMILY, asked.toLowerCase()) ? FAMILY[asked.toLowerCase()] : null;
+const asked = (params.get("name") || params.get("to") || "").trim().toLowerCase();
+
+const preset = Object.hasOwn(FAMILY, asked) ? FAMILY[asked] : null;
 const person = preset || { name: NO_NAME, message: DEFAULT_MESSAGE };
+
+const $ = id => document.getElementById(id);
+
+$("name").textContent = person.name;
+$("greet").textContent = preset ? `Merry Christmas, ${person.name}` : "Merry Christmas";
+$("message").textContent = person.message;
+
+document.title = $("greet").textContent;
 const $ = id => document.getElementById(id);
 $("name").textContent = person.name;
 $("greet").textContent = preset ? `Merry Christmas, ${person.name}` : "Merry Christmas";
