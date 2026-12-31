@@ -4,7 +4,9 @@ const FAMILY = {                     // special messages: ?name=Dad (the old ?to
   mom:     { name: "Mom",     message: DEFAULT_MESSAGE },
   dad:     { name: "Dad",     message: "Thank you for your strength, your patience and every warm hug. May the New Year bring you health, joy and time to rest. Merry Christmas!" },
   aizere:  { name: "Aizere",  message: DEFAULT_MESSAGE },
-  arina:   { name: "Arina",   message: DEFAULT_MESSAGE }
+  arina:   { name: "Arina",   message: DEFAULT_MESSAGE },
+  nikita:  { name: "Nikita",  message: DEFAULT_MESSAGE },
+  adiya:   { name: "Adiya",   message: DEFAULT_MESSAGE }
 };
 const NO_NAME = "to you";            // shown when the link has no name from the list
 // ====================================
