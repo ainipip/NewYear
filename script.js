@@ -6,7 +6,8 @@ const FAMILY = {                     // special messages: ?name=Dad (the old ?to
   aizere:  { name: "Aizere",  message: DEFAULT_MESSAGE },
   arina:   { name: "Arina",   message: DEFAULT_MESSAGE },
   nikita:  { name: "Nikita",  message: DEFAULT_MESSAGE },
-  adiya:   { name: "Adiya",   message: DEFAULT_MESSAGE }
+  adiya:   { name: "Adiya",   message: DEFAULT_MESSAGE },
+  ayazhan: { name: "Ayazhan", message: DEFAULT_MESSAGE }
 };
 const NO_NAME = "to you";            // shown when the link has no name from the list
 // ====================================
