@@ -1,0 +1,16 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;overflow:hidden;background:#000;color:#fbe9b7;font-family:"Cormorant Garamond",Georgia,serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas.hot{cursor:pointer}
+header{position:fixed;top:max(2.5vh,env(safe-area-inset-top));width:100%;text-align:center;pointer-events:none}
+h1{font-weight:500;font-size:clamp(2rem,min(8vw,6.5vh),4.2rem);text-shadow:0 0 24px #d9a93f88}
+#name{font-family:"Great Vibes",cursive;font-size:clamp(2.2rem,min(10vw,7.5vh),4.8rem);line-height:1.1;color:#ffd978;text-shadow:0 0 8px #ffbf3f,0 0 34px #ff9d1f99;overflow-wrap:anywhere;padding:0 16px}
+button{font:inherit;font-size:1.1rem;color:#fbe9b7;background:#000a;border:1px solid #d9a93f77;border-radius:99px;padding:8px 22px;cursor:pointer}
+button:hover,button:focus-visible{border-color:#ffd978;box-shadow:0 0 18px #ffbf3f66}
+#open{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));white-space:nowrap}
+#card{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));width:min(92vw,560px);max-height:55vh;overflow:auto;transform:translateX(-50%);text-align:center;padding:22px;border:1px solid #d9a93f66;border-radius:18px;background:#070502e6;box-shadow:0 0 60px #ffae2a33;animation:rise .8s ease both}
+#card[hidden]{display:none}
+h2{font:400 2.1rem "Great Vibes",cursive;color:#ffd978}
+#message{font-size:clamp(1.1rem,4.4vw,1.35rem);line-height:1.55;margin:8px 0 16px}
+@keyframes rise{from{opacity:0;margin-bottom:-30px}}
+@media(min-width:900px){#card{left:auto;right:3vw;bottom:50%;transform:translateY(50%);width:min(27vw,420px);max-height:80vh}}
